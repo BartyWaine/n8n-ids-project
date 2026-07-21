@@ -1,0 +1,55 @@
+# 📊 Information Security Management (CS 3104) - End-Term Assessment
+## 🛡️ CyberWeak Enterprise Cloud Dashboard & Telemetry Report
+
+### 1. Hardcoded Baseline Exposure Metrics (Pre-Mitigation)
+
+| Threat Scenario | Single Loss Expectancy (SLE) | Annual Rate of Occurrence (ARO) | Annual Loss Expectancy (ALE) |
+| :--- | :--- | :--- | :--- |
+| **Threat 1: Prompt Theft** | $45,000 | 0.5 | $22,500.0 |
+| **Threat 2: Credential Compromise** | $35,000 | 2.0 | $70,000.0 |
+| **Threat 3: Agent Breakout** | $22,000 | 4.0 | $88,000.0 |
+| **TOTAL** | - | - | **$180,500.0** |
+
+---
+
+### 2. Mitigated Exposure Metrics (Post-Mitigation)
+
+- **Threat 1 (Prompt Theft) Mitigation**: Exposure Factor drops by 80% (SLE drops to 20% of baseline: $9,000)
+- **Threat 2 (Credential Compromise) Mitigation**: ARO drops to 0.2
+- **Threat 3 (Agent Breakout) Mitigation**: SLE drops to 25% of baseline (SLE drops to $5,500)
+
+| Threat Scenario | Mitigated SLE | Mitigated ARO | Mitigated ALE |
+| :--- | :--- | :--- | :--- |
+| **Threat 1: Prompt Theft** | $9,000 | 0.5 | $4,500.0 |
+| **Threat 2: Credential Compromise** | $35,000 | 0.2 | $7,000.0 |
+| **Threat 3: Agent Breakout** | $5,500 | 4.0 | $22,000.0 |
+| **TOTAL** | - | - | **$33,500.0** |
+
+---
+
+### 3. Quantitative Financial Telemetry Formulas
+
+#### A. Single Loss Expectancy (SLE)
+$$\text{SLE} = \text{Asset Value} \times \text{Exposure Factor}$$
+
+#### B. Annual Loss Expectancy (ALE)
+$$\text{ALE} = \text{SLE} \times \text{ARO}$$
+- **Pre-Mitigation ALE**:
+  $$\text{ALE}_{\text{pre}} = \$22,500 + \$70,000 + \$88,000 = \$180,500$$
+- **Post-Mitigation ALE**:
+  $$\text{ALE}_{\text{post}} = \$4,500 + \$7,000 + \$22,000 = \$33,500$$
+
+#### C. Return on Security Investment (ROSI)
+$$\text{ROSI} = \frac{\text{ALE}_{\text{before}} - \text{ALE}_{\text{after}} - \text{Mitigation Cost}}{\text{Mitigation Cost}} \times 100\%$$
+
+- **Calculation**:
+  $$\text{ROSI} = \frac{\$180,500 - \$33,500 - \$10,500}{\$10,500} \times 100\%$$
+  $$\text{ROSI} = \frac{\$136,500}{\$10,500} \times 100\% = 1,300\%$$
+
+---
+
+### 4. ROSI Verification Output
+
+- **Mitigation Cost**: $10,500
+- **Calculated ROSI**: 1300.00%
+- **Verifiable Outcome Status**: **SUCCESSFULLY VERIFIED**

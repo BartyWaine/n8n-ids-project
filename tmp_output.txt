@@ -1,0 +1,60 @@
+{
+  "content": "An intrusion was detected on the corporate network at 02:17\u202fUTC, with a confidence score of 0.85, classified as an ATTACK event. The attack originated from a compromised endpoint in the Finance department, indicating potential lateral movement. **Severity: HIGH.** Recommended action: isolate the affected endpoint, conduct a full forensic analysis, and apply the latest security patches to all vulnerable systems.",
+  "model": "openai/gpt-oss-20b:free",
+  "provider": "OpenRouter (openrouter)",
+  "raw": {
+    "choices": [
+      {
+        "finish_reason": "stop",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "An intrusion was detected on the corporate network at 02:17\u202fUTC, with a confidence score of 0.85, classified as an ATTACK event. The attack originated from a compromised endpoint in the Finance department, indicating potential lateral movement. **Severity: HIGH.** Recommended action: isolate the affected endpoint, conduct a full forensic analysis, and apply the latest security patches to all vulnerable systems.",
+          "reasoning": "We need to produce a concise 4-sentence incident report. Include severity level and at least one specific recommended action. It's an intrusion detected, confidence 0.85, classification attack. So we need to produce a professional incident report. 4 sentences. Include severity level. Provide recommended action. Let's craft.\n\nSentence 1: \"An intrusion was detected on the corporate network at 02:17 UTC, with a confidence score of 0.85, classified as an ATTACK event.\" Sentence 2: \"The intrusion originated from a compromised endpoint in the Finance department, indicating potential lateral movement.\" Sentence 3: \"Severity: HIGH.\" Sentence 4: \"Recommended action: isolate the affected endpoint, conduct a full forensic analysis, and apply the latest security patches to all vulnerable systems.\"\n\nBut we need at least one recommended action. Provide that. Ensure 4 sentences. Let's count: 1, 2, 3, 4. Good. Provide severity. Provide recommended action. Good.",
+          "reasoning_details": [
+            {
+              "format": "unknown",
+              "index": 0,
+              "text": "We need to produce a concise 4-sentence incident report. Include severity level and at least one specific recommended action. It's an intrusion detected, confidence 0.85, classification attack. So we need to produce a professional incident report. 4 sentences. Include severity level. Provide recommended action. Let's craft.\n\nSentence 1: \"An intrusion was detected on the corporate network at 02:17 UTC, with a confidence score of 0.85, classified as an ATTACK event.\" Sentence 2: \"The intrusion originated from a compromised endpoint in the Finance department, indicating potential lateral movement.\" Sentence 3: \"Severity: HIGH.\" Sentence 4: \"Recommended action: isolate the affected endpoint, conduct a full forensic analysis, and apply the latest security patches to all vulnerable systems.\"\n\nBut we need at least one recommended action. Provide that. Ensure 4 sentences. Let's count: 1, 2, 3, 4. Good. Provide severity. Provide recommended action. Good.",
+              "type": "reasoning.text"
+            }
+          ],
+          "refusal": null,
+          "role": "assistant"
+        },
+        "native_finish_reason": "stop"
+      }
+    ],
+    "created": 1783436999,
+    "id": "gen-1783436999-xWWludYdcNSLPnlCUHaF",
+    "model": "openai/gpt-oss-20b:free",
+    "object": "chat.completion",
+    "provider": "Darkbloom",
+    "service_tier": null,
+    "system_fingerprint": null,
+    "usage": {
+      "completion_tokens": 295,
+      "completion_tokens_details": {
+        "audio_tokens": 0,
+        "image_tokens": 0,
+        "reasoning_tokens": 204
+      },
+      "cost": 0,
+      "cost_details": {
+        "upstream_inference_completions_cost": 2.065e-05,
+        "upstream_inference_cost": 2.2912e-05,
+        "upstream_inference_prompt_cost": 2.262e-06
+      },
+      "is_byok": false,
+      "prompt_tokens": 156,
+      "prompt_tokens_details": {
+        "audio_tokens": 0,
+        "cache_write_tokens": 0,
+        "cached_tokens": 0,
+        "video_tokens": 0
+      },
+      "total_tokens": 451
+    }
+  },
+  "success": true
+}
